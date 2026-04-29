@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="checker" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">Security tool</p>
+        <h1 id="page-title">Password Strength Checker</h1>
+        <p class="summary">Test a password locally and get instant feedback on length, variety, common patterns, and estimated resistance.</p>
+      </div>
+
+      <div class="password-panel">
+        <label for="password">Enter a password</label>
+        <div class="input-row">
+          <input id="password" type="password" autocomplete="new-password" spellcheck="false" aria-describedby="privacy-note">
+          <button class="icon-button" id="togglePassword" type="button" aria-label="Show password" title="Show password">
+            <span aria-hidden="true">Show</span>
+          </button>
+        </div>
+        <p id="privacy-note">Runs in your browser only. Nothing is sent or saved.</p>
+      </div>
+
+      <div class="meter-card" aria-live="polite">
+        <div class="meter-header">
+          <div>
+            <span class="label">Strength</span>
+            <strong id="strengthLabel">Empty</strong>
+          </div>
+          <span id="scoreLabel">0 / 100</span>
+        </div>
+        <div class="meter-track" aria-hidden="true">
+          <div id="meterFill"></div>
+        </div>
+        <p id="crackTime">Start typing to see an estimate.</p>
+      </div>
+
+      <section class="feedback-grid" aria-label="Password feedback">
+        <article class="feedback-card">
+          <h2>Checklist</h2>
+          <ul id="rulesList"></ul>
+        </article>
+
+        <article class="feedback-card">
+          <h2>Suggestions</h2>
+          <ul id="suggestionsList"></ul>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
