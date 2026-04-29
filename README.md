@@ -1,19 +1,26 @@
-# Password Strength Checker
+Password Strength Checker
+Live Demo
 
-## Live Demo
-https://tranj90987-code.github.io/password-checker-/
+https://tranj90987-code.github.io/password-checker/
 
-## Overview
-A web-based password strength checker that evaluates password security in real time using entropy, pattern detection, and rule-based validation.
+Overview
 
-## Features
-- Live strength meter
-- Password show/hide toggle
-- Security checklist
-- Suggestions for improvement
-- Crack-time estimation
-
-## Technologies
-- HTML
-- CSS
-- JavaScript
+A web-based password strength analyzer that evaluates password security in real time using entropy calculation, pattern detection, and rule-based validation. The tool provides dynamic feedback, identifies weak password structures, and estimates brute-force crack time.
+---
+Features
+Live strength meter
+Password show/hide toggle
+Security checklist
+Suggestions for improvement
+Crack-time estimation
+Detection of common and weak password patterns
+Security Concepts Demonstrated
+Password entropy calculation
+Brute-force attack estimation
+Pattern and dictionary-based weakness detection
+Client-side input validation
+---
+Technologies Used
+HTML
+CSS
+JavaScript
