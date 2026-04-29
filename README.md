@@ -2,7 +2,7 @@
 
 ## Live Demo
 
-https://tranj90987-code.github.io/password-checker/
+[https://tranj90987-code.github.io/password-checker/](https://tranj90987-code.github.io/password-checker-/)
 
 ---
 
